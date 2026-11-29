@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.0.0 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.0.1 - Guido Cauli <guido.cauli@gmail.com>*
 
 [English](README.md) · **Italiano**
 
@@ -118,6 +118,16 @@ In PDF, inclusi in ogni pacchetto:
 - [Manuale del server](CoreHack-Manuale-Server.pdf)
 - [Server Manual](CoreHack-Server-Manual.pdf) (inglese)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (francese)
+
+## Novità 3.0.1
+
+Una patch della beta:
+
+- **Tutorial.** Il passo che porta fino al nodo bersaglio non blocca più i clic: i nodi intermedi si scelgono di nuovo sulla mappa, con Next e con la Classica.
+- **Android.** Il testo di serie segue la grandezza dello schermo: 175% sui telefoni, 125% su un tablet da 10,6", una via di mezzo fra i due. Se lo cambi nelle Opzioni, resta la tua scelta (con questo aggiornamento il testo torna una volta al valore di serie).
+- **itch.io.** La schermata del titolo porta l'indirizzo della pagina del gioco (si apre con un clic su Windows, macOS e Linux), ripetuto nei riconoscimenti.
+- **MultiEmu.** Le cartucce portano le date del loro mondo.
+- **Manuali.** Il manuale del server c'è anche in inglese e in francese.
 
 ## Novità 3.0.0
 

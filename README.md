@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.0.0 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.0.1 - Guido Cauli <guido.cauli@gmail.com>*
 
 **English** · [Italiano](README.it.md)
 
@@ -118,6 +118,16 @@ PDF manuals, included in every package:
 - [Server Manual](CoreHack-Server-Manual.pdf) (English)
 - [Manuale del server](CoreHack-Manuale-Server.pdf) (Italian)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (French)
+
+## What's new in 3.0.1
+
+A patch to the beta:
+
+- **Tutorial.** The step that takes you to the target node no longer blocks clicks: you can pick the nodes along the way on the map again, in Next and in Classic.
+- **Android.** The default text size follows the size of the screen: 175% on phones, 125% on a 10.6" tablet, something in between for the rest. If you change it in the Options, your choice stays (with this update the text goes back to the default once).
+- **itch.io.** The title screen shows the address of the game's page (one click opens it on Windows, macOS and Linux), and so do the credits.
+- **MultiEmu.** The cartridges carry the dates of their own world.
+- **Manuals.** The server manual is now in English and French too.
 
 ## What's new in 3.0.0
 
