@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.0.1 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.0.2 - Guido Cauli <guido.cauli@gmail.com>*
 
 [English](README.md) · **Italiano**
 
@@ -118,6 +118,16 @@ In PDF, inclusi in ogni pacchetto:
 - [Manuale del server](CoreHack-Manuale-Server.pdf)
 - [Server Manual](CoreHack-Server-Manual.pdf) (inglese)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (francese)
+
+## Novità 3.0.2
+
+Una patch della beta, soprattutto per Android:
+
+- **Tastiera.** Con Invio o "Fatto" il campo si conferma e la tastiera si ritira (resta aperta solo se il cursore passa a un altro campo dello stesso modulo); toccando fuori si chiude e non si riapre più da sola.
+- **Volume.** I tasti del volume regolano subito la musica del gioco, con il pannello del telefono.
+- **Musica.** Se l'uscita audio si ferma o non parte (per esempio quando il gioco torna dal secondo piano o cambia l'uscita), il gioco la rimette in moto da sé.
+- **Mercato.** Comprando un programma nuovo si resta sul Mercato: la scheda dei Programmi è pronta quando la apri.
+- **Caratteri.** CoreHack Mono è riconosciuto come carattere monospaziato anche fuori dal gioco.
 
 ## Novità 3.0.1
 
