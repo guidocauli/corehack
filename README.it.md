@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.0.2 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.1.0 - Guido Cauli <guido.cauli@gmail.com>*
 
 [English](README.md) · **Italiano**
 
@@ -118,6 +118,14 @@ In PDF, inclusi in ogni pacchetto:
 - [Manuale del server](CoreHack-Manuale-Server.pdf)
 - [Server Manual](CoreHack-Server-Manual.pdf) (inglese)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (francese)
+
+## Novità 3.1.0
+
+- **Clipboard.** Una linguetta sul bordo sinistro dello schermo tiene i dati che copi con un clic: indirizzi, numeri di conto, celle delle tabelle. Aperta la linguetta, un tocco su una voce la incolla nel campo con il cursore.
+- **Esfiltrazione.** Alcuni clienti vogliono un solo dato (un nome, un indirizzo, un numero di conto, una sigla, una password) e lo chiedono per posta appena accetti: il lavoro si chiude rispondendo a quella mail, scrivendo la risposta o scegliendola dalla Clipboard, anche senza tastiera. Si risponde una volta sola.
+- **Nuovi tipi di contratto.** Lavori puliti (il cliente paga solo se nessuno si accorge di te), intercettazioni (il bersaglio resta a portata solo per un po'), cimici (oggi pianti un agente, fra qualche giorno torni a prenderne il raccolto) e contrattacchi (dopo una difesa riuscita, risali con Traceroute i salti dell'attaccante fino al suo gateway per un premio in più).
+- **Tutorial.** Il tutorial Blue spiega come si vince e come si perde una difesa, e l'attaccante torna da un altro indirizzo dopo il primo blocco. Il tutorial dell'assedio si fa con le mani: scegli tu l'indirizzo, blocchi, ripari, pulisci e usi una contromossa, poi una breve prova generale e com'è andata.
+- **Android.** Il briefing dei contratti ha tutto il pannello (i programmi raccomandati lo seguono nella stessa area che scorre), le finestre lasciano spazio alla linguetta della Clipboard e accettando senza i programmi raccomandati il gioco dice quali mancano.
 
 ## Novità 3.0.2
 

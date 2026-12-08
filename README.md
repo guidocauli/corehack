@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.0.2 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.1.0 - Guido Cauli <guido.cauli@gmail.com>*
 
 **English** · [Italiano](README.it.md)
 
@@ -118,6 +118,14 @@ PDF manuals, included in every package:
 - [Server Manual](CoreHack-Server-Manual.pdf) (English)
 - [Manuale del server](CoreHack-Manuale-Server.pdf) (Italian)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (French)
+
+## What's new in 3.1.0
+
+- **Clipboard.** A tab on the left edge of the screen keeps the data you copy with a click: addresses, account numbers, table cells. With the tab open, a tap on an entry pastes it into the field with the cursor.
+- **Exfiltration.** Some clients want a single piece of data (a name, an address, an account number, a handle, a password) and ask for it by mail as soon as you accept: you close the job by replying to that mail, typing the answer or picking it from the Clipboard, even without a keyboard. You only get to reply once.
+- **New kinds of contract.** Clean jobs (the client pays only if nobody notices you), interceptions (the target is within reach only for a while), bugs (plant an agent today, come back for its harvest in a few days) and counterattacks (after a successful defence, follow the attacker's hops back to their gateway with Traceroute for an extra reward).
+- **Tutorials.** The Blue tutorial explains how a defence is won and lost, and the attacker comes back from another address after the first block. The siege tutorial is hands-on: you pick the address, block, repair, clean and use a countermove yourself, then face a short dress rehearsal and hear how it went.
+- **Android.** The contract briefing gets the whole panel (the recommended programs follow it in the same scrolling area), the windows leave room for the Clipboard tab, and accepting without the recommended programs tells you which ones are missing.
 
 ## What's new in 3.0.2
 
