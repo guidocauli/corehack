@@ -39,6 +39,10 @@ Nothing to install: extract the archive and start the game from its folder. Mult
 - **EN:** Android: the contract briefing gets the whole panel and, if you accept without the recommended programs, the game tells you which ones are missing.
 - **IT:** Aggiornamenti automatici: il gioco controlla su GitHub se c'è una versione nuova, la scarica, ne verifica la firma e la installa al riavvio, dopo aver copiato i salvataggi; se non parte, torna da solo alla precedente. Nelle Opzioni: Automatici, Solo avviso o Spenti. Su Android avvisa e apre questa pagina.
 - **EN:** Automatic updates: the game checks GitHub for a new version, downloads it, verifies its signature and installs it on restart, after copying your saves; if it fails to start, it goes back to the previous one by itself. In the Options: Automatic, Notify only or Off. On Android it notifies you and opens this page.
+- **IT:** Prestazioni: gli aggiornamenti al secondo seguono la frequenza del monitor (niente scatti a 144 o 165 Hz), gli aloni degli IDS non rallentano più le missioni e su Linux i portatili con due schede grafiche usano da soli quella dedicata.
+- **EN:** Performance: updates per second follow the monitor's refresh rate (no stutter at 144 or 165 Hz), IDS halos no longer slow missions down, and on Linux laptops with two graphics cards the game uses the discrete one by itself.
+- **IT:** Database: un clic su un dato della tabella lo copia nella Clipboard, il doppio clic lo modifica.
+- **EN:** Database: a click on a table value copies it to the Clipboard, a double-click edits it.
 - **IT:** L'editor delle missioni (`-editor`) e gli altri strumenti non vanno più in crash all'avvio (issue #1).
 - **EN:** The mission editor (`-editor`) and the other tools no longer crash on launch (issue #1).
 
