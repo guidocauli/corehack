@@ -126,6 +126,8 @@ In PDF, inclusi in ogni pacchetto:
 - **Nuovi tipi di contratto.** Lavori puliti (il cliente paga solo se nessuno si accorge di te), intercettazioni (il bersaglio resta a portata solo per un po'), cimici (oggi pianti un agente, fra qualche giorno torni a prenderne il raccolto) e contrattacchi (dopo una difesa riuscita, risali con Traceroute i salti dell'attaccante fino al suo gateway per un premio in più).
 - **Tutorial.** Il tutorial Blue spiega come si vince e come si perde una difesa, e l'attaccante torna da un altro indirizzo dopo il primo blocco. Il tutorial dell'assedio si fa con le mani: scegli tu l'indirizzo, blocchi, ripari, pulisci e usi una contromossa, poi una breve prova generale e com'è andata.
 - **Android.** Il briefing dei contratti ha tutto il pannello (i programmi raccomandati lo seguono nella stessa area che scorre), le finestre lasciano spazio alla linguetta della Clipboard e accettando senza i programmi raccomandati il gioco dice quali mancano.
+- **Aggiornamenti automatici.** Ogni tanto il gioco chiede a GitHub se c'è una versione nuova. Se c'è, la scarica, ne controlla la firma e la installa al riavvio («Riavvia ora» o «Al prossimo avvio»). Prima di installarla copia i salvataggi, e se la nuova versione non parte torna da solo a quella di prima. Nelle Opzioni, alla riga *Aggiornamenti*, si sceglie fra Automatici, Solo avviso e Spenti. Se la cartella del gioco non è scrivibile e su Android il gioco avvisa soltanto e apre la pagina della release; le versioni del Microsoft Store le aggiorna lo Store.
+- **Correzioni.** L'editor delle missioni (`-editor`) e gli altri strumenti non vanno più in crash all'avvio (issue #1).
 
 ## Novità 3.0.2
 

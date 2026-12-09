@@ -126,6 +126,8 @@ PDF manuals, included in every package:
 - **New kinds of contract.** Clean jobs (the client pays only if nobody notices you), interceptions (the target is within reach only for a while), bugs (plant an agent today, come back for its harvest in a few days) and counterattacks (after a successful defence, follow the attacker's hops back to their gateway with Traceroute for an extra reward).
 - **Tutorials.** The Blue tutorial explains how a defence is won and lost, and the attacker comes back from another address after the first block. The siege tutorial is hands-on: you pick the address, block, repair, clean and use a countermove yourself, then face a short dress rehearsal and hear how it went.
 - **Android.** The contract briefing gets the whole panel (the recommended programs follow it in the same scrolling area), the windows leave room for the Clipboard tab, and accepting without the recommended programs tells you which ones are missing.
+- **Automatic updates.** Now and then the game asks GitHub whether there is a new version. If there is, it downloads it, checks its signature and installs it on restart ("Restart now" or "Next time"). Before installing it copies your saves, and if the new version fails to start it goes back to the previous one by itself. In the Options, on the *Updates* row, you choose Automatic, Notify only or Off. When the game folder is not writable, and on Android, the game only notifies you and opens the release page; Microsoft Store versions are updated by the Store.
+- **Fixes.** The mission editor (`-editor`) and the other tools no longer crash on launch (issue #1).
 
 ## What's new in 3.0.2
 

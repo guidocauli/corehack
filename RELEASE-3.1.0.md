@@ -37,6 +37,10 @@ Nothing to install: extract the archive and start the game from its folder. Mult
 - **EN:** Tutorials: the Blue one explains how you win and the attacker comes back from another address; the siege one is hands-on and ends with a dress rehearsal.
 - **IT:** Android: il briefing dei contratti ha tutto il pannello e, accettando senza i programmi raccomandati, il gioco dice quali mancano.
 - **EN:** Android: the contract briefing gets the whole panel and, if you accept without the recommended programs, the game tells you which ones are missing.
+- **IT:** Aggiornamenti automatici: il gioco controlla su GitHub se c'è una versione nuova, la scarica, ne verifica la firma e la installa al riavvio, dopo aver copiato i salvataggi; se non parte, torna da solo alla precedente. Nelle Opzioni: Automatici, Solo avviso o Spenti. Su Android avvisa e apre questa pagina.
+- **EN:** Automatic updates: the game checks GitHub for a new version, downloads it, verifies its signature and installs it on restart, after copying your saves; if it fails to start, it goes back to the previous one by itself. In the Options: Automatic, Notify only or Off. On Android it notifies you and opens this page.
+- **IT:** L'editor delle missioni (`-editor`) e gli altri strumenti non vanno più in crash all'avvio (issue #1).
+- **EN:** The mission editor (`-editor`) and the other tools no longer crash on launch (issue #1).
 
 ## Novità 3.0.2 / What's new in 3.0.2
 
