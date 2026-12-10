@@ -39,12 +39,18 @@ Nothing to install: extract the archive and start the game from its folder. Mult
 - **EN:** Android: the contract briefing gets the whole panel and, if you accept without the recommended programs, the game tells you which ones are missing.
 - **IT:** Aggiornamenti automatici: il gioco controlla su GitHub se c'è una versione nuova, la scarica, ne verifica la firma e la installa al riavvio, dopo aver copiato i salvataggi; se non parte, torna da solo alla precedente. Nelle Opzioni: Automatici, Solo avviso o Spenti. Su Android avvisa e apre questa pagina.
 - **EN:** Automatic updates: the game checks GitHub for a new version, downloads it, verifies its signature and installs it on restart, after copying your saves; if it fails to start, it goes back to the previous one by itself. In the Options: Automatic, Notify only or Off. On Android it notifies you and opens this page.
-- **IT:** Prestazioni: gli aggiornamenti al secondo seguono la frequenza del monitor (niente scatti a 144 o 165 Hz), gli aloni degli IDS non rallentano più le missioni e su Linux i portatili con due schede grafiche usano da soli quella dedicata.
-- **EN:** Performance: updates per second follow the monitor's refresh rate (no stutter at 144 or 165 Hz), IDS halos no longer slow missions down, and on Linux laptops with two graphics cards the game uses the discrete one by itself.
+- **IT:** Prestazioni: gli aggiornamenti al secondo seguono la frequenza del monitor (niente scatti a 144 o 165 Hz), gli aloni degli IDS non rallentano più le missioni su Linux i portatili con due schede grafiche usano da soli quella dedicata, e le schermate con molte animazioni e la Rubrica non rallentano più.
+- **EN:** Performance: updates per second follow the monitor's refresh rate (no stutter at 144 or 165 Hz), IDS halos no longer slow missions down, on Linux laptops with two graphics cards the game uses the discrete one by itself, and screens with many animations and the Directory no longer slow down.
 - **IT:** Database: un clic su un dato della tabella lo copia nella Clipboard, il doppio clic lo modifica.
 - **EN:** Database: a click on a table value copies it to the Clipboard, a double-click edits it.
-- **IT:** L'editor delle missioni (`-editor`) e gli altri strumenti non vanno più in crash all'avvio (issue #1).
-- **EN:** The mission editor (`-editor`) and the other tools no longer crash on launch (issue #1).
+- **IT:** Indagini: alcuni contratti non dicono dove si trova il bersaglio, solo quello che il cliente ne sa.
+- **EN:** Investigations: some contracts don't say where the target is, only what the client knows about it.
+- **IT:** Registri delle connessioni: chi si è collegato, quando e per fare cosa. C'è chi vuole un nome, chi vuole incastrare qualcuno e chi vuole scagionarlo. A volte un nome è solo l'inizio.
+- **EN:** Connection logs: who connected, when and to do what. Some clients want a name, some want to frame someone and some want to clear them. Sometimes a name is only the beginning.
+- **IT:** Briefing e suggerimenti riscritti, più tempo per le operazioni in più fasi, File Manager che segnala solo i file del contratto, chiusura delle finestre a quadrato pieno.
+- **EN:** Briefings and tips rewritten, more time for multi-phase operations, a File Manager that marks only the contract's files, solid square close buttons.
+- **IT:** Correzioni: TraceVeil all'inizio delle missioni, la finestra Eventi all'ingresso nel gateway, gli esagoni senza antialiasing, i contratti con un file omonimo su un altro host, le domande per posta sulle aziende della Rubrica; l'editor delle missioni (`-editor`) e gli altri strumenti non vanno più in crash all'avvio (issue #1).
+- **EN:** Fixes: TraceVeil at the start of missions, the Events window on entering the gateway, hexagons without antialiasing, contracts with a same-named file on another host, mailed questions about the companies in the Directory; the mission editor (`-editor`) and the other tools no longer crash on launch (issue #1).
 
 ## Novità 3.0.2 / What's new in 3.0.2
 
