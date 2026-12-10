@@ -62,7 +62,7 @@ Non si installa: estrai l'archivio e avvia il gioco dalla cartella. Server multi
 
 ## Il mondo
 
-Trent'anni dopo il Grande Blackout che spense la vecchia Internet, la Rete è un bene privato. Cavi, nodi e dati appartengono al **Concordato Aziendale**. **NetGuard** la sorveglia in nome dell'ordine. Il **Collettivo Lumen** la vuole libera e pubblica. La **Rete Nera** ci vive ai margini e ci fa affari. La reputazione con ciascuna fazione, da -100 a +100, decide quali contratti ti vengono offerti, quali gateway si aprono e quanto vale il tuo nome. Servirne una spesso significa tradirne un'altra.
+Trent'anni dopo il Grande Blackout che spense la vecchia Internet, la Rete è un bene privato. Cavi, nodi e dati appartengono al **Concordato Aziendale**. **NetGuard** la protegge e, per farlo, la sorveglia. Il **Collettivo Lumen** la vuole libera e pubblica, anche a spese di chi ne possiede un pezzo. La **Rete Nera** ci vive ai margini, dove nessuno è escluso ma vale la legge del più forte. La reputazione con ciascuna fazione, da -100 a +100, decide quali contratti ti vengono offerti, quali gateway si aprono e quanto vale il tuo nome. Servirne una spesso significa tradirne un'altra, e nessuna ha del tutto ragione o del tutto torto.
 
 Le grandi città sono cresciute in verticale, ad anelli: in alto, al sole del Primo Anello, il potere e i media di regime; in mezzo la manifattura, i servizi e la controinformazione di Lumen; in fondo i Bassifondi e la Fossa, dove è nata la Rete Nera.
 

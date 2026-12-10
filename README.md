@@ -62,7 +62,7 @@ Nothing to install: extract the archive and start the game from its folder. The 
 
 ## The world
 
-Thirty years after the Great Blackout switched off the old Internet, the Net is private property. Cables, nodes and data belong to the **Corporate Concord**. **NetGuard** polices it in the name of order. The **Lumen Collective** wants it free and public. The **Black Net** lives and trades in its margins. Your standing with each, from -100 to +100, decides which contracts you are offered, which gateways open and what your name is worth. Serving one often means betraying another.
+Thirty years after the Great Blackout switched off the old Internet, the Net is private property. Cables, nodes and data belong to the **Corporate Concord**. **NetGuard** protects it and, to do so, watches it. The **Lumen Collective** wants it free and public, even at the expense of those who own a piece of it. The **Black Net** lives in its margins, where nobody is shut out but the strongest rule. Your standing with each, from -100 to +100, decides which contracts you are offered, which gateways open and what your name is worth. Serving one often means betraying another, and none of them is entirely right or entirely wrong.
 
 The great cities have grown upwards, in rings: at the top, in the sun of the First Ring, power and the regime's media; in the middle, manufacturing, services and Lumen's counter-information; at the bottom the Sinks and the Pit, where the Black Net was born.
 
