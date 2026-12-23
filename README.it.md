@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.1.0 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.2.0 - Guido Cauli <guido.cauli@gmail.com>*
 
 [English](README.md) · **Italiano**
 
@@ -118,6 +118,22 @@ In PDF, inclusi in ogni pacchetto:
 - [Manuale del server](CoreHack-Manuale-Server.pdf)
 - [Server Manual](CoreHack-Server-Manual.pdf) (inglese)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (francese)
+
+## Novità 3.2.0
+
+- **Contatti.** Nella Rubrica non si paga più a scatola chiusa: a una persona si chiede una cosa precisa (un nome della sua rubrica, dove abita qualcuno, qualcosa su di sé) e la risposta arriva per posta, con quello che vuole in cambio. Chi ha debiti vuole crediti, chi i crediti li ha già chiede un lavoro; il prezzo lo fa la persona, e sale con le volte che la paghi. Sotto la sua lettera si accetta o si lascia perdere. A qualcuno si può anche proporre uno stipendio da informatore: se accetta, ogni pochi giorni scrive quello che viene a sapere.
+- **Allegati.** I programmi che i personaggi danno in premio arrivano in allegato alla loro risposta: si salvano su disco o si installano subito, e i pacchetti salvati si installano anche dall'Archiviazione.
+- **Operazioni in due tempi.** Un privato o un'azienda sa che da qualche parte c'è un documento che lo riguarda, ma non sa dove né come si chiama. Prima lo si cerca e si risponde al cliente con il nome giusto; qualche giorno dopo arriva il contratto per prenderlo.
+- **Programmi dei clienti.** Alcuni clienti non vogliono un file: vogliono che un loro programma giri su certi host. Lo si ritira dal loro archivio, lo si carica e lo si avvia.
+- **Documenti con i campi.** Alterare un file non è più un gesto generico: schede di provenienza, dispacci, rapporti e pagine dei siti hanno pochi campi, e il cliente vuole che uno dica una cosa precisa senza toccare il resto.
+- **Identità prese in prestito.** Alcuni host chiedono la voce di una persona, altri rispondono solo agli host della loro rete. Quattro programmi nuovi (VoxPrint, VoxMimic, Fingerprint e HostSpoofer) aprono queste porte, finché l'azienda non rinnova il suo staff informatico.
+- **Indagini.** Rintracciare un indirizzo o scoprire chi c'è dietro a qualcuno paga un po' più del contratto medio del tuo livello; anche le richieste d'identificazione degli altri operatori.
+- **Contratti.** Al posto dei motti delle fazioni, una nota breve del committente su quello che vuole; indirizzi, file e bersagli dei briefing controllati uno per uno; i lavori di caricamento non indicano più un file bersaglio a caso. Indirizzi e nomi nei briefing, nell'Archivio, nel Diario e nelle risposte di Whois, NSLookup, Traceroute e Ping si copiano con un clic.
+- **Next.** La versione di un programma (originale, α, β, ω) si sceglie dalla pastiglia con i puntini, e resta quella in uso finché non la cambi o ne arriva una nuova; Riscrivi log ha la sua pastiglia per il bersaglio. Inspect è in cima al File Manager, e i file nascosti o segreti si annunciano con un suono e un lampo viola. ArpScan ha il suo pulsante; un host appena aperto mostra «Accesso effettuato»; i programmi sperimentali hanno una scheda chiara sotto il puntatore; nella Rubrica la scheda si allarga trascinandone il bordo.
+- **Assedio.** Abbandona è in fondo, lontano dalle contromosse; i secondi di ricarica stanno accanto alla barra; la CPU mostra quanto è carica, già in preparazione. Un assedio non è mai più forte di quanto l'hardware del tuo gateway permetta di affrontare.
+- **I Guardiani.** Le regole delle loro Prove si vedono sulla mappa, ciascuna a modo suo.
+- **Atmosfera.** La pioggia si sente da dietro i vetri, più scura, e ogni tanto tuona. Nel carattere del gioco la S e il 5 non si confondono più.
+- **Correzioni.** Le richieste dei personaggi non tornano più in bacheca dopo essere state completate né due volte di seguito, e la prima lettera di chi si fa avanti contiene già la presentazione. Niente più messaggi che giudicano le tue scelte. Nel rapporto di fine missione non compaiono più le scoperte vuote («segreto: niente»). Le lettere dei personaggi senza scadenza non mettono fretta. L'etichetta del numero di scansioni non copre più la riga di Inspect.
 
 ## Novità 3.1.0
 

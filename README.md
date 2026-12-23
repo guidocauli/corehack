@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.1.0 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.2.0 - Guido Cauli <guido.cauli@gmail.com>*
 
 **English** · [Italiano](README.it.md)
 
@@ -118,6 +118,22 @@ PDF manuals, included in every package:
 - [Server Manual](CoreHack-Server-Manual.pdf) (English)
 - [Manuale del server](CoreHack-Manuale-Server.pdf) (Italian)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (French)
+
+## What's new in 3.2.0
+
+- **Contacts.** In the Directory you no longer pay blind: you ask a person for something specific (a name from their address book, where someone lives, something about themselves) and the answer comes by mail, with what they want in exchange. People in debt want credits, people who already have credits ask for a job; they set the price, and it goes up the more often you pay them. Under their letter you accept or forget it. You can also offer someone a retainer as an informant: if they accept, every few days they write you what they hear.
+- **Attachments.** Programs that characters give as rewards come attached to their reply: save them to disk or install them right away, and saved packages can be installed from Storage too.
+- **Two-step operations.** A private client or a company knows there is a document about them somewhere, but not where or what it is called. First you search for it and answer the client with the right name; a few days later the contract to take it arrives.
+- **Clients' programs.** Some clients don't want a file: they want a program of theirs running on certain hosts. You collect it from their archive, upload it and start it.
+- **Documents with fields.** Altering a file is no longer a generic gesture: provenance records, dispatches, reports and web pages have a few fields, and the client wants one of them to say something precise without touching the rest.
+- **Borrowed identities.** Some hosts ask for a person's voice, others only answer hosts of their own network. Four new programs (VoxPrint, VoxMimic, Fingerprint and HostSpoofer) open these doors, until the company renews its IT staff.
+- **Investigations.** Tracing an address or finding out who is behind someone pays a little more than the average contract at your level; so do the identification requests from other operators.
+- **Contracts.** Instead of faction slogans, a short note from the client about what they want; addresses, files and targets in briefings checked one by one; upload jobs no longer mark a random target file. Addresses and names in briefings, in the Archive, in the Diary and in Whois, NSLookup, Traceroute and Ping answers are copied with a click.
+- **Next.** A program's version (original, α, β, ω) is picked from the dots pill and stays in use until you change it or a new one arrives; Rewrite log has its own pill for the target. Inspect sits at the top of the File Manager, and hidden or secret files announce themselves with a sound and a violet flash. ArpScan has its own button; a host you just opened shows "Access Granted"; experimental programs get a clear card under the pointer; in the Directory the card widens when you drag its edge.
+- **Siege.** Abandon sits at the bottom, away from the countermeasures; the cooldown seconds sit beside the bar; the CPU shows its load, already during preparation. A siege is never stronger than your gateway's hardware can take on.
+- **The Guardians.** The rules of their Trials show on the map, each in its own way.
+- **Atmosphere.** The rain is heard from behind the glass, darker, and now and then it thunders. In the game's typeface S and 5 no longer look alike.
+- **Fixes.** Characters' requests no longer come back to the board after you complete them or twice in a row, and the first letter of someone who comes forward already introduces them. No more messages judging your choices. The end-of-mission report no longer lists empty findings ("secret: none"). Characters' letters without a deadline don't rush you. The scan count label no longer covers the Inspect row.
 
 ## What's new in 3.1.0
 
