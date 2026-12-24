@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.2.0 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.2.1 - Guido Cauli <guido.cauli@gmail.com>*
 
 [English](README.md) · **Italiano**
 
@@ -118,6 +118,11 @@ In PDF, inclusi in ogni pacchetto:
 - [Manuale del server](CoreHack-Manuale-Server.pdf)
 - [Server Manual](CoreHack-Server-Manual.pdf) (inglese)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (francese)
+
+## Novità 3.2.1
+
+- **Android.** Le caselle a discesa (in particolare le categorie della Rubrica e le reti visitate di recente) hanno righe più alte, senza scritte accavallate, e l'elenco aperto sta davvero sopra il resto: toccando una voce non si apre quello che c'è sotto.
+- **Contatti.** Se quando accetti il prezzo sai già tutto quello che quella persona poteva raccontare, i crediti non vengono presi.
 
 ## Novità 3.2.0
 

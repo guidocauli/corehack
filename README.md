@@ -1,6 +1,6 @@
 # Core:Hack: Blackout
 
-*Core:Hack 3.2.0 - Guido Cauli <guido.cauli@gmail.com>*
+*Core:Hack 3.2.1 - Guido Cauli <guido.cauli@gmail.com>*
 
 **English** · [Italiano](README.it.md)
 
@@ -118,6 +118,11 @@ PDF manuals, included in every package:
 - [Server Manual](CoreHack-Server-Manual.pdf) (English)
 - [Manuale del server](CoreHack-Manuale-Server.pdf) (Italian)
 - [Manuel du serveur](CoreHack-Manuel-Serveur.pdf) (French)
+
+## What's new in 3.2.1
+
+- **Android.** Drop-down lists (notably the Directory categories and the recently visited networks) have taller rows with no overlapping text, and the open list now really sits on top: tapping an entry no longer opens what lies beneath.
+- **Contacts.** If by the time you accept the price you already know everything that person could tell you, no credits are taken.
 
 ## What's new in 3.2.0
 
